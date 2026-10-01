@@ -22,6 +22,8 @@ Planned (see project north star):
 
 ## Install
 
+Download the [latest 0.1.0 SNAPSHOT JAR](https://github.com/zhu-bio/qupath-extension-spatial-tools/releases/download/0.1.0/qupath-extension-spatial-tools-0.1.0-SNAPSHOT.jar), or build it locally with `./gradlew build`.
+
 Copy `build/libs/qupath-extension-spatial-tools-*.jar` to your QuPath extensions folder, e.g.:
 
 - `~/QuPath/v0.7/extensions/`
