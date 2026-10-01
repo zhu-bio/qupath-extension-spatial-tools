@@ -1,0 +1,11 @@
+id,x,y,group,sample,fov,seurat_barcode
+p1,100.0,200.0,A,s1,1,AAAC
+p2,150.0,250.0,A,s1,1,AAAT
+p3,200.0,300.0,A,s1,2,AACG
+p4,250.0,350.0,B,s2,2,AAGT
+p5,300.0,400.0,B,s2,3,ACCC
+p6,350.0,450.0,B,s2,3,AGGC
+p7,400.0,500.0,C,s3,4,ATGC
+p8,450.0,550.0,C,s3,4,CAAA
+p9,500.0,600.0,C,s3,5,CACA
+p10,550.0,650.0,C,s3,5,CCCC

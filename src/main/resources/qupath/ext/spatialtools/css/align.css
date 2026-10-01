@@ -1,0 +1,26 @@
+/* Spatial Tools toolbar — selected Pan: darker background only (no size/icon change). */
+
+.tool-bar .align-pan-toggle:selected {
+    -fx-background-color: derive(-fx-base, -25%);
+}
+
+.tool-bar .align-pan-toggle:selected:hover {
+    -fx-background-color: derive(-fx-base, -30%);
+}
+
+.tool-bar .align-pan-toggle:selected:focused {
+    -fx-background-color: derive(-fx-base, -25%);
+}
+
+/* Soften Modena’s ~0.4 disabled opacity for icon toolbar buttons */
+.tool-bar .button:disabled {
+    -fx-opacity: 0.7;
+}
+
+/* Scale dialog — distinct from Spatial Tools side pane */
+.align-scale-dialog {
+    -fx-border-color: #3a7bd5;
+    -fx-border-width: 2;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
