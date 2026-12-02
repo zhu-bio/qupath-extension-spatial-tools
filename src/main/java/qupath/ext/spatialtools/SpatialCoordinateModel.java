@@ -142,6 +142,13 @@ public class SpatialCoordinateModel {
         selected.clear();
     }
 
+    /** Select every point, regardless of its coordinates or visibility in the image viewer. */
+    public int selectAllPoints() {
+        selected.clear();
+        selected.set(0, points.size());
+        return selected.cardinality();
+    }
+
     /**
      * Load CSV coordinates verbatim (no scale / center). {@code activeTagKeys} defaults
      * to all attribute columns when null.

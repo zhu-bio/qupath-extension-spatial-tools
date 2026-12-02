@@ -31,6 +31,26 @@ class SpatialCoordinateModelTest {
     }
 
     @Test
+    void selectAllPointsReplacesSelectionAndIncludesOffImagePoints() throws Exception {
+        SpatialCoordinateModel model = loadSynthetic();
+        model.selectInsideShape(new java.awt.geom.Rectangle2D.Double(90, 190, 20, 20));
+        assertEquals(1, model.getSelectedCount());
+
+        assertEquals(model.size(), model.selectAllPoints());
+        assertEquals(model.size(), model.getSelectedCount());
+        assertTrue(model.getSelectedIndices().get(model.size() - 1));
+        assertFalse(model.isDirty());
+        assertFalse(model.canUndo());
+    }
+
+    @Test
+    void selectAllPointsOnEmptyModelIsSafe() {
+        SpatialCoordinateModel model = new SpatialCoordinateModel();
+        assertEquals(0, model.selectAllPoints());
+        assertEquals(0, model.getSelectedCount());
+    }
+
+    @Test
     void uncheckedActiveKeysDoNotDropColumnsOnSave() throws Exception {
         SpatialCoordinateModel model = loadSynthetic();
         model.setActiveTagKeys(List.of("group"));

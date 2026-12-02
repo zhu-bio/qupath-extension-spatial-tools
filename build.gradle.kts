@@ -5,7 +5,7 @@ plugins {
 qupathExtension {
     name = "qupath-extension-spatial-tools"
     group = "qupath.ext.spatialtools"
-    version = "0.1.0-SNAPSHOT"
+    version = "0.1.1"
     description = "Toolkit bridging spatial omics coordinates and histology in QuPath."
     automaticModule = "qupath.ext.spatialtools"
 }

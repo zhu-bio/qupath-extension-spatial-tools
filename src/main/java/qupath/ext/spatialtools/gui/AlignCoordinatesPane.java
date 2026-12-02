@@ -476,6 +476,13 @@ public class AlignCoordinatesPane {
                                 IconFactory.createNode(16, 16, PathIcons.SELECTION_MODE),
                                 "Select points inside the selected annotation ROI", e -> selectInRoi()),
                         iconButton(
+                                IconFactory.createNode(FontAwesome.Glyph.CHECK),
+                                "Select all points, including points outside the image view", e -> {
+                            model.selectAllPoints();
+                            updateStatus();
+                            repaintViewer();
+                        }),
+                        iconButton(
                                 IconFactory.createNode(FontAwesome.Glyph.TIMES),
                                 "Clear the current point selection", e -> {
                             model.clearSelection();
